@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gun Store | Weapons & Explosives</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        coffee: '#795548',
+                        coffeeDark: '#5D4037',
+                        beige: '#F5EFE6',
+                        sand: '#D6C3A5',
+                        sandLight: '#E8DDD0',
+                        ink: '#3E2F28'
+                    },
+                    fontFamily: {
+                        heading: ['"Playfair Display"', 'Georgia', 'serif'],
+                        body: ['"Source Sans 3"', 'Arial', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { font-family: 'Source Sans 3', Arial, sans-serif; }
+        .font-heading { font-family: 'Playfair Display', Georgia, serif; }
+    </style>
+</head>
+<body class="bg-beige text-ink min-h-screen">
+
+    <!-- Header -->
+    <header class="bg-[#FBF8F3] border-b border-sandLight sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between gap-4 flex-wrap">
+            <div class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-coffee text-beige rounded-xl flex items-center justify-center shadow">
+                    <!-- Simple gun icon -->
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M3 10h11l1-2h4l2 2v2h-2l-1 3h-2l-1-3H9l-.8 2.4A1 1 0 0 1 7.25 15H5.5l.8-3H3v-2z" fill="currentColor"/>
+                    </svg>
+                </div>
+                <div>
+                    <h1 class="font-heading text-2xl sm:text-3xl font-bold text-ink leading-tight">
+                        Gun <span class="text-coffee">Store</span>
+                    </h1>
+                    <p class="text-sm text-[#6D5F58]">Weapons, Explosives & Tactical Gear</p>
+                </div>
+            </div>
+            <div class="text-sm font-semibold text-coffee bg-[#EFE6D9] border border-sandLight px-4 py-2 rounded-full">
+                Premium Collection
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-b from-[#FBF8F3] to-beige border-b border-sandLight">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+            <p class="text-xs font-bold tracking-[0.2em] uppercase text-coffee mb-3">Our Arsenal</p>
+            <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-ink leading-tight mb-4">
+                Powerful Gear for <span class="text-coffee">Every Mission</span>
+            </h2>
+            <p class="text-base sm:text-lg text-[#6D5F58] max-w-2xl leading-relaxed">
+                Explore our collection of pistols, rifles, shotguns, explosives, dynamites, and tactical equipment.
+                Built for power, precision, and reliability.
+            </p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-10 sm:py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Section Heading -->
+            <div class="flex items-end justify-between gap-4 flex-wrap mb-8">
+                <div>
+                    <p class="text-xs font-bold tracking-[0.18em] uppercase text-coffee mb-2">Browse Products</p>
+                    <h2 class="font-heading text-2xl sm:text-3xl font-bold text-ink">Featured Weapons</h2>
+                </div>
+                <p id="productCount" class="text-sm font-semibold text-coffee bg-[#EFE6D9] border border-sandLight px-4 py-2 rounded-full">
+                    0 Products
+                </p>
+            </div>
+
+            <!-- Status Message -->
+            <div id="statusMessage" class="mb-4"></div>
+
+            <!-- Product Grid (cards will be added by JavaScript) -->
+            <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- Product cards are generated dynamically from JavaScript -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#EFE6D9] border-t border-sand mt-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <p class="font-heading text-xl font-bold text-ink">Gun <span class="text-coffee">Store</span></p>
+            <p class="text-sm text-[#6D5F58]">Quality weapons & tactical gear collection.</p>
+            <p class="text-sm text-[#7A706A]">&copy; 2026 Gun Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
