@@ -14,7 +14,7 @@ const products = [
     category: "Pistol",
     rating: 4.8,
     image:
-      "https://images.pexels.com/photos/525542/pexels-photo-525542.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.unsplash.com/photo-1595590424283-b8f17842773f?w=600&auto=format&fit=crop&q=60",
   },
   {
     _id: "2",
@@ -40,7 +40,7 @@ const products = [
     category: "Pistol",
     rating: 4.9,
     image:
-      "https://images.pexels.com/photos/889709/pexels-photo-889709.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/53208/pexels-photo-53208.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "4",
@@ -53,7 +53,7 @@ const products = [
     category: "Pistol",
     rating: 4.8,
     image:
-      "https://images.pexels.com/photos/35435/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/525542/pexels-photo-525542.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "5",
@@ -79,7 +79,7 @@ const products = [
     category: "Rifle",
     rating: 4.8,
     image:
-      "https://images.pexels.com/photos/3602946/pexels-photo-3602946.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/370664/pexels-photo-370664.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "7",
@@ -105,7 +105,7 @@ const products = [
     category: "Rifle",
     rating: 4.8,
     image:
-      "https://images.pexels.com/photos/17952073/pexels-photo-17952073.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/262384/pexels-photo-262384.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "9",
@@ -118,7 +118,7 @@ const products = [
     category: "Shotgun",
     rating: 4.7,
     image:
-      "https://images.pexels.com/photos/6873175/pexels-photo-6873175.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/163443/war-desert-guns-gunshow-163443.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "10",
@@ -131,7 +131,7 @@ const products = [
     category: "Shotgun",
     rating: 4.6,
     image:
-      "https://images.pexels.com/photos/10134377/pexels-photo-10134377.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/889709/pexels-photo-889709.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "11",
@@ -144,7 +144,7 @@ const products = [
     category: "Shotgun",
     rating: 4.9,
     image:
-      "https://images.pexels.com/photos/10622724/pexels-photo-10622724.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/163438/war-desert-guns-gunshow-163438.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "12",
@@ -157,7 +157,7 @@ const products = [
     category: "Shotgun",
     rating: 4.5,
     image:
-      "https://images.pexels.com/photos/14296757/pexels-photo-14296757.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/163443/war-desert-guns-gunshow-163443.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "13",
@@ -170,7 +170,7 @@ const products = [
     category: "SMG",
     rating: 4.8,
     image:
-      "https://images.pexels.com/photos/12827841/pexels-photo-12827841.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/78783/submachine-gun-rifle-automatic-weapon-weapon-78783.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "14",
@@ -183,7 +183,7 @@ const products = [
     category: "SMG",
     rating: 4.6,
     image:
-      "https://images.pexels.com/photos/14520607/pexels-photo-14520607.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/78783/submachine-gun-rifle-automatic-weapon-weapon-78783.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "15",
@@ -196,7 +196,7 @@ const products = [
     category: "SMG",
     rating: 4.9,
     image:
-      "https://images.pexels.com/photos/15346286/pexels-photo-15346286.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/236992/pexels-photo-236992.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "16",
@@ -209,7 +209,7 @@ const products = [
     category: "Sniper Rifle",
     rating: 5.0,
     image:
-      "https://images.pexels.com/photos/31918899/pexels-photo-31918899.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/864987/pexels-photo-864987.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "17",
@@ -222,7 +222,7 @@ const products = [
     category: "Sniper Rifle",
     rating: 4.9,
     image:
-      "https://images.pexels.com/photos/13844632/pexels-photo-13844632.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/600694/pexels-photo-600694.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "18",
@@ -235,7 +235,7 @@ const products = [
     category: "Sniper Rifle",
     rating: 4.7,
     image:
-      "https://images.pexels.com/photos/27551045/pexels-photo-27551045.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/370664/pexels-photo-370664.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "19",
@@ -248,7 +248,7 @@ const products = [
     category: "Sniper Rifle",
     rating: 4.8,
     image:
-      "https://images.pexels.com/photos/163443/war-desert-guns-gunshow-163443.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/262384/pexels-photo-262384.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "20",
@@ -261,7 +261,7 @@ const products = [
     category: "Explosive",
     rating: 4.6,
     image:
-      "https://images.pexels.com/photos/12339654/pexels-photo-12339654.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/163489/war-desert-guns-gunshow-163489.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "21",
@@ -274,7 +274,7 @@ const products = [
     category: "Explosive",
     rating: 4.5,
     image:
-      "https://images.pexels.com/photos/163489/war-desert-guns-gunshow-163489.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/73909/nuclear-weapons-test-nuclear-weapon-weapons-test-73909.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "22",
@@ -287,7 +287,7 @@ const products = [
     category: "Explosive",
     rating: 4.4,
     image:
-      "https://images.pexels.com/photos/13916750/pexels-photo-13916750.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/417070/pexels-photo-417070.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "23",
@@ -300,7 +300,7 @@ const products = [
     category: "Dynamite",
     rating: 4.7,
     image:
-      "https://images.pexels.com/photos/73833/worm-s-eye-view-us-army-soldiers-73833.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/804416/pexels-photo-804416.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "24",
@@ -313,7 +313,7 @@ const products = [
     category: "Dynamite",
     rating: 4.8,
     image:
-      "https://images.pexels.com/photos/14614414/pexels-photo-14614414.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/163489/war-desert-guns-gunshow-163489.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "25",
@@ -326,7 +326,7 @@ const products = [
     category: "Explosive",
     rating: 4.9,
     image:
-      "https://images.pexels.com/photos/11420462/pexels-photo-11420462.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/804416/pexels-photo-804416.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "26",
@@ -339,7 +339,7 @@ const products = [
     category: "Heavy Weapon",
     rating: 4.9,
     image:
-      "https://images.pexels.com/photos/11420460/pexels-photo-11420460.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/73833/worm-s-eye-view-us-army-soldiers-73833.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "27",
@@ -352,7 +352,7 @@ const products = [
     category: "Heavy Weapon",
     rating: 4.8,
     image:
-      "https://images.pexels.com/photos/163438/war-desert-guns-gunshow-163438.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/864987/pexels-photo-864987.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "28",
@@ -378,7 +378,7 @@ const products = [
     category: "Ammo",
     rating: 4.7,
     image:
-      "https://images.pexels.com/photos/5202429/pexels-photo-5202429.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/92373/pexels-photo-92373.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
   {
     _id: "30",
@@ -391,7 +391,7 @@ const products = [
     category: "Heavy Weapon",
     rating: 4.8,
     image:
-      "https://images.pexels.com/photos/8554518/pexels-photo-8554518.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "https://images.pexels.com/photos/78783/submachine-gun-rifle-automatic-weapon-weapon-78783.jpeg?auto=compress&cs=tinysrgb&w=600",
   },
 ];
 
